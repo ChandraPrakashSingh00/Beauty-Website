@@ -1,8 +1,23 @@
-# React + Vite
+# Beauty Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, elegant, and responsive Beauty Website designed to showcase beauty products, skincare services, makeup collections, and beauty-related offerings. The website provides an attractive user interface with a smooth browsing experience across all devices.
 
-Currently, two official plugins are available:
+## ✨ Features
+- Modern and attractive UI design
+- Fully responsive layout
+- Beauty product and service showcase
+- Skincare and makeup sections
+- Product categories
+- Promotional banners and offers
+- Smooth navigation and animations
+- Contact and inquiry section
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## 🎯 Objective
+To create a professional online beauty platform that presents beauty products and services in an elegant way while providing users with a smooth and engaging experience.
+
+**Tagline:** "Enhance Your Beauty, Celebrate Your Confidence."
